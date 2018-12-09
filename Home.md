@@ -15,3 +15,17 @@ Notes and Desires
 - App store or graphical pkgmanager for easy install for pkgs
 - WiFi Manager : http://pkgsrc.se/net/dhcpcd-gtk
 Things to consider
+
+Tests:
+ currently testing Live ISO using this on NetBSD 8.0 : https://github.com/tsutsui/netbsd-teokureliveimage 
+
+  1.  clone repo
+  2.  change mkliveimage.sh to OS108 name
+  3.  change list name under list folder according to date 'date +%C%y%m%d'
+  4.  get NetBSD source and build tools
+  5.  use script now and test on qemu
+
+btw TOOLDIR path is TOOLDIR=/usr/src/obj/tooldir.NetBSD-8.0-amd64
+
+I still have to play more with it. Result: i can boot img but X wont start yet.
+
