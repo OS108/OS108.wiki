@@ -4,7 +4,7 @@ This is a place were we can gather our thoughts, ideas
 ### Road Map Notes
 1. Get a list of all applications to be installed by default, i.e. Midori, Libreoffice, etc 
 2. Document what needs to be configured for window manager and applications to run correctly. For example services to be launched in rc.conf and locale and/or changes to login.conf, .xinitrc 
-3. Settle on default desktop. Preference is CinnamonDE
+3. Settle on default desktop. Preference is CinnamonDE, MATE works well as of now
 4. Adding stuff to the installer ISO.
 
 TODO
