@@ -29,3 +29,4 @@ btw TOOLDIR path is TOOLDIR=/usr/src/obj/tooldir.NetBSD-8.0-amd64
 
 I still have to play more with it. Result: i can boot img but X wont start yet.
 
+Other resources to study and test : https://www.netbsd.org/docs/bootcd.html
